@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Book Nook</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>BOOK NOOK</h1>
+
+    <h2>Add Book</h2>
+    <input id="title" placeholder="Book Title">
+    <input id="author" placeholder="Author">
+    <button onclick="addBook()">Add Book</button>
+
+    <h2>Books</h2>
+    <button onclick="getBooks()">Show Books</button>
+    <ul id="books"></ul>
+
+    <h2>Request a Book</h2>
+    <input id="student" placeholder="Your Name">
+    <input id="book" placeholder="Book Title">
+    <button onclick="sendRequest()">Send Request</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
